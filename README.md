@@ -45,7 +45,7 @@ See also
 - ✅ Code linting using [flake8](https://flake8.pycqa.org/en/latest/)
 - 📊 Code coverage reports using [codecov](https://about.codecov.io/sign-up/)
 - 🛳️ Automatic release to [PyPI](https://pypi.org) using [twine](https://twine.readthedocs.io/en/latest/) and github actions.
-- 🎯 Entry points to execute your program using `python -m <project_name>` or `$ project_name` with basic CLI argument parsing.
+- 🎯 Entry points to execute your program using `python -m <credit_load_service_control>` or `$ credit_load_service_control` with basic CLI argument parsing.
 - 🔄 Continuous integration using [Github Actions](.github/workflows/) with jobs to lint, test and release your project on Linux, Mac and Windows environments.
 
 > Curious about architectural decisions on this template? read [ABOUT_THIS_TEMPLATE.md](ABOUT_THIS_TEMPLATE.md)  
@@ -56,51 +56,51 @@ See also
 <!--  DELETE THE LINES ABOVE THIS AND WRITE YOUR PROJECT README BELOW -->
 
 ---
-# project_name
+# credit_load_service_control
 
-[![codecov](https://codecov.io/gh/author_name/project_urlname/branch/main/graph/badge.svg?token=project_urlname_token_here)](https://codecov.io/gh/author_name/project_urlname)
-[![CI](https://github.com/author_name/project_urlname/actions/workflows/main.yml/badge.svg)](https://github.com/author_name/project_urlname/actions/workflows/main.yml)
+[![codecov](https://codecov.io/gh/MyZeRy155/Credit-Load-Service-Control/branch/main/graph/badge.svg?token=Credit-Load-Service-Control_token_here)](https://codecov.io/gh/MyZeRy155/Credit-Load-Service-Control)
+[![CI](https://github.com/MyZeRy155/Credit-Load-Service-Control/actions/workflows/main.yml/badge.svg)](https://github.com/MyZeRy155/Credit-Load-Service-Control/actions/workflows/main.yml)
 
-project_description
+Awesome credit_load_service_control created by MyZeRy155
 
 ## Install
 
 from source
 ```bash
-git clone https://github.com/author_name/project_urlname project_name
-cd project_name
+git clone https://github.com/MyZeRy155/Credit-Load-Service-Control credit_load_service_control
+cd credit_load_service_control
 make install
 ```
 
 from pypi
 
 ```bash
-pip install project_name
+pip install credit_load_service_control
 ```
 
 ## Executing
 
 ```bash
-$ project_name run --port 8080
+$ credit_load_service_control run --port 8080
 ```
 
 or
 
 ```bash
-python -m project_name run --port 8080
+python -m credit_load_service_control run --port 8080
 ```
 
 or
 
 ```bash
-$ uvicorn project_name:app
+$ uvicorn credit_load_service_control:app
 ```
 
 ## CLI
 
 ```bash
-❯ project_name --help
-Usage: project_name [OPTIONS] COMMAND [ARGS]...
+❯ credit_load_service_control --help
+Usage: credit_load_service_control [OPTIONS] COMMAND [ARGS]...
 
 Options:
   --install-completion [bash|zsh|fish|powershell|pwsh]
@@ -119,8 +119,8 @@ Commands:
 ### Creating a user
 
 ```bash
-❯ project_name create-user --help
-Usage: project_name create-user [OPTIONS] USERNAME PASSWORD
+❯ credit_load_service_control create-user --help
+Usage: credit_load_service_control create-user [OPTIONS] USERNAME PASSWORD
 
   Create user
 
@@ -136,7 +136,7 @@ Options:
 **IMPORTANT** To create an admin user on the first run:
 
 ```bash
-project_name create-user admin admin --superuser
+credit_load_service_control create-user admin admin --superuser
 ```
 
 ### The Shell
@@ -144,7 +144,7 @@ project_name create-user admin admin --superuser
 You can enter an interactive shell with all the objects imported.
 
 ```bash
-❯ project_name shell       
+❯ credit_load_service_control shell       
 Auto imports: ['app', 'settings', 'User', 'engine', 'cli', 'create_user', 'select', 'session', 'Content']
 
 In [1]: session.query(Content).all()
@@ -158,12 +158,12 @@ Out[3]: [Content(text='string', title='string', created_time='2021-09-14T19:25:0
 
 ## API
 
-Run with `project_name run` and access http://127.0.0.1:8000/docs
+Run with `credit_load_service_control run` and access http://127.0.0.1:8000/docs
 
 ![](https://raw.githubusercontent.com/rochacbruno/fastapi-project-template/master/docs/api.png)
 
 
-**For some api calls you must authenticate** using the user created with `project_name create-user`.
+**For some api calls you must authenticate** using the user created with `credit_load_service_control create-user`.
 
 ## Testing
 
@@ -196,18 +196,18 @@ tests/test_user_api.py::test_user_create PASSED                           [100%]
 ----------- coverage: platform linux, python 3.9.6-final-0 -----------
 Name                              Stmts   Miss  Cover
 -----------------------------------------------------
-project_name/__init__.py              4      0   100%
-project_name/app.py                  16      1    94%
-project_name/cli.py                  21      0   100%
-project_name/config.py                5      0   100%
-project_name/db.py                   10      0   100%
-project_name/models/__init__.py       0      0   100%
-project_name/models/content.py       47      1    98%
-project_name/routes/__init__.py      11      0   100%
-project_name/routes/content.py       52     25    52%
-project_name/routes/security.py      15      1    93%
-project_name/routes/user.py          52     26    50%
-project_name/security.py            103     12    88%
+credit_load_service_control/__init__.py              4      0   100%
+credit_load_service_control/app.py                  16      1    94%
+credit_load_service_control/cli.py                  21      0   100%
+credit_load_service_control/config.py                5      0   100%
+credit_load_service_control/db.py                   10      0   100%
+credit_load_service_control/models/__init__.py       0      0   100%
+credit_load_service_control/models/content.py       47      1    98%
+credit_load_service_control/routes/__init__.py      11      0   100%
+credit_load_service_control/routes/content.py       52     25    52%
+credit_load_service_control/routes/security.py      15      1    93%
+credit_load_service_control/routes/user.py          52     26    50%
+credit_load_service_control/security.py            103     12    88%
 -----------------------------------------------------
 TOTAL                               336     66    80%
 
@@ -229,7 +229,7 @@ make fmt   # formats the code
 This project uses [Dynaconf](https://dynaconf.com) to manage configuration.
 
 ```py
-from project_name.config import settings
+from credit_load_service_control.config import settings
 ```
 
 ## Acessing variables
@@ -258,14 +258,14 @@ dynaconf_merge = true
 echo = true
 ```
 
-> `dynaconf_merge` is a boolean that tells if the settings should be merged with the default settings defined in project_name/default.toml.
+> `dynaconf_merge` is a boolean that tells if the settings should be merged with the default settings defined in credit_load_service_control/default.toml.
 
 ### As environment variables
 ```bash
-export PROJECT_NAME_KEY=value
-export PROJECT_NAME_KEY="@int 42"
-export PROJECT_NAME_KEY="@jinja {{ this.db.uri }}"
-export PROJECT_NAME_DB__uri="@jinja {{ this.db.uri | replace('db', 'data') }}"
+export credit_load_service_control_KEY=value
+export credit_load_service_control_KEY="@int 42"
+export credit_load_service_control_KEY="@jinja {{ this.db.uri }}"
+export credit_load_service_control_DB__uri="@jinja {{ this.db.uri | replace('db', 'data') }}"
 ```
 
 ### Secrets
@@ -279,7 +279,7 @@ can read those variables.
 ### Switching environments
 
 ```bash
-PROJECT_NAME_ENV=production project_name run
+credit_load_service_control_ENV=production credit_load_service_control run
 ```
 
 Read more on https://dynaconf.com

@@ -16,10 +16,10 @@ echo "Description: $description";
 
 echo "Renaming project..."
 
-original_author="author_name"
-original_name="project_name"
-original_urlname="project_urlname"
-original_description="project_description"
+original_author="MyZeRy155"
+original_name="credit_load_service_control"
+original_urlname="Credit-Load-Service-Control"
+original_description="Awesome credit_load_service_control created by MyZeRy155"
 # for filename in $(find . -name "*.*") 
 for filename in $(git ls-files) 
 do
@@ -30,7 +30,7 @@ do
     echo "Renamed $filename"
 done
 
-mv project_name $name
+mv credit_load_service_control $name
 
 # This command runs only once on GHA!
 rm -rf .github/template.yml

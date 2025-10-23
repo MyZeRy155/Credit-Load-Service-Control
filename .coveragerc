@@ -1,8 +1,8 @@
 [run]
-source = project_name
+source = credit_load_service_control
 
 [report]
 omit =
     */python?.?/*
     */site-packages/nose/*
-    project_name/__main__.py
+    credit_load_service_control/__main__.py

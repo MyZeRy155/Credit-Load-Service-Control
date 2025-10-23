@@ -23,18 +23,18 @@ def read(*paths, **kwargs):
 
 
 description = """
-project_name API helps you do awesome stuff. 🚀
+credit_load_service_control API helps you do awesome stuff. 🚀
 """
 
 app = FastAPI(
-    title="project_name",
+    title="credit_load_service_control",
     description=description,
     version=read("VERSION"),
-    terms_of_service="http://project_name.com/terms/",
+    terms_of_service="http://credit_load_service_control.com/terms/",
     contact={
-        "name": "author_name",
-        "url": "http://project_name.com/contact/",
-        "email": "author_name@project_name.com",
+        "name": "MyZeRy155",
+        "url": "http://credit_load_service_control.com/contact/",
+        "email": "MyZeRy155@credit_load_service_control.com",
     },
     license_info={
         "name": "The Unlicense",
